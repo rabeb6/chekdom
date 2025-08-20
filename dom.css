@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  padding: 30px;
+}
+
+/* Cart Container */
+.cart {
+  max-width: 700px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Individual Cart Item */
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
+}
+
+.item-name {
+  flex: 2;
+  font-size: 18px;
+  color: #333;
+}
+
+.item-price {
+  flex: 1;
+  font-size: 16px;
+  color: #444;
+}
+
+/* Quantity Controls */
+.quantity-controls {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+}
+
+.quantity {
+  min-width: 25px;
+  text-align: center;
+}
+
+.plus-btn,
+.minus-btn {
+  padding: 5px 10px;
+  background-color: #eee;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.plus-btn:hover,
+.minus-btn:hover {
+  background-color: #ddd;
+}
+
+/* Like and Delete Buttons */
+.like-btn,
+.delete-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.like-btn {
+  color: #ccc;
+  transition: color 0.3s ease;
+}
+
+.like-btn.liked {
+  color: red;
+}
+
+.delete-btn {
+  color: #888;
+}
+
+.delete-btn:hover {
+  color: #e74c3c;
+}
+
+/* Total Price Section */
+.cart-total {
+  text-align: right;
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
